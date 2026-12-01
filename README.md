@@ -24,7 +24,7 @@ From the field data — a user building a fabrication auto-dimension tool over s
 
 10 outside users in two months; 6,400+ scripts run through it in the field.
 
-## What's inside (193 tools in this build; 220+ in the latest)
+## What's inside (223 tools on the live server; areas below counted from 193 tool declarations)
 
 | Area | Tools | Examples |
 |---|---:|---|
@@ -48,6 +48,8 @@ From the field data — a user building a fabrication auto-dimension tool over s
 - **Many objects, one call.** Twelve columns or ten walls are one batch: one answer, one picture, one Ctrl+Z.
 - **It works in the file you have open** — never starts another Rhino or opens another document unless asked.
 - **It remembers its mistakes** and reads the lesson before similar work.
+- **A no-clash gate.** A geometry call that would create a clash is held: reported, or rolled back with the person asked.
+- **A receipt for every call.** Rhino's own document events say exactly what each call changed and where it now stands.
 </details>
 
 <details>
